@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+warehouse/*.db*
+landing_zone/csv/*.csv
+landing_zone/json/*
+data/csv_source/
+data/*.csv
+!.gitkeep
