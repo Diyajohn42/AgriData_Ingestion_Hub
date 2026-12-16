@@ -4,4 +4,5 @@ fastapi
 uvicorn
 streamlit
 requests
-sqlalchemy
+sqlalchemy>=2.0,<2.1
+pytest
